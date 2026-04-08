@@ -1,0 +1,30 @@
+{
+  "name": "ipc-explorer",
+  "version": "1.0.0",
+  "description": "IPC/CPC国际专利分类号查询、解释与层级浏览工具",
+  "main": "dist/index.js",
+  "types": "dist/index.d.ts",
+  "files": ["dist", "data"],
+  "scripts": {
+    "build": "tsc",
+    "test": "ts-node src/cli.ts search H01L",
+    "cli": "ts-node src/cli.ts",
+    "lint": "tsc --noEmit"
+  },
+  "keywords": [
+    "ipc", "cpc", "patent", "classification",
+    "专利分类", "IPC分类号", "国际专利分类"
+  ],
+  "author": "CNIPA.AI <dev@cnipa.ai>",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/CNIPA-AI/ipc-explorer"
+  },
+  "homepage": "https://cnipa.ai",
+  "devDependencies": {
+    "typescript": "^5.4.0",
+    "ts-node": "^10.9.0",
+    "@types/node": "^20.0.0"
+  }
+}

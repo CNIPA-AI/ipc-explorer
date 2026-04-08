@@ -1,0 +1,129 @@
+{
+  "A": {
+    "title_zh": "人类生活必需",
+    "title_en": "Human Necessities",
+    "classes": {
+      "A01": { "zh": "农业；林业；畜牧业；狩猎；诱捕；捕鱼", "en": "Agriculture; Forestry; Animal Husbandry; Hunting; Trapping; Fishing" },
+      "A21": { "zh": "烘焙；食用面团", "en": "Baking; Edible Doughs" },
+      "A22": { "zh": "屠宰；肉品处理；家禽或鱼的加工", "en": "Butchering; Meat Treatment; Processing Poultry or Fish" },
+      "A23": { "zh": "食品或食料；其处理", "en": "Foods or Foodstuffs; Treatment Thereof" },
+      "A24": { "zh": "烟草；雪茄烟；香烟；电子烟", "en": "Tobacco; Cigars; Cigarettes; Electronic Cigarettes" },
+      "A41": { "zh": "服装", "en": "Wearing Apparel" },
+      "A42": { "zh": "头部覆盖物", "en": "Headwear" },
+      "A43": { "zh": "鞋类", "en": "Footwear" },
+      "A44": { "zh": "小件日用品", "en": "Haberdashery; Jewellery" },
+      "A45": { "zh": "手携物品或旅行物品", "en": "Hand or Travelling Articles" },
+      "A46": { "zh": "刷类制品", "en": "Brushware" },
+      "A47": { "zh": "家具；家庭用的物品或设备", "en": "Furniture; Domestic Articles or Appliances" },
+      "A61": { "zh": "医学或兽医学；卫生学", "en": "Medical or Veterinary Science; Hygiene" },
+      "A62": { "zh": "救生；消防", "en": "Life-Saving; Fire-Fighting" },
+      "A63": { "zh": "运动；游戏；娱乐活动", "en": "Sports; Games; Amusements" }
+    }
+  },
+  "B": {
+    "title_zh": "作业；运输",
+    "title_en": "Performing Operations; Transporting",
+    "classes": {
+      "B01": { "zh": "物理或化学的方法或装置", "en": "Physical or Chemical Processes or Apparatus in General" },
+      "B05": { "zh": "喷射或雾化；施加液体或其他流动材料", "en": "Spraying or Atomising; Applying Liquids or Other Fluent Materials" },
+      "B21": { "zh": "基本上无切削的金属机械加工；金属冲压", "en": "Mechanical Metal-Working Without Essentially Removing Material" },
+      "B22": { "zh": "铸造；粉末冶金", "en": "Casting; Powder Metallurgy" },
+      "B23": { "zh": "机床；未列入其他类的金属加工", "en": "Machine Tools; Metal-Working Not Otherwise Provided For" },
+      "B25": { "zh": "手工工具；便携式动力工具", "en": "Hand Tools; Portable Power-Driven Tools" },
+      "B29": { "zh": "塑料的加工；一般处于塑性状态物质的加工", "en": "Working of Plastics" },
+      "B32": { "zh": "层状产品", "en": "Layered Products" },
+      "B33": { "zh": "增材制造技术", "en": "Additive Manufacturing Technology" },
+      "B60": { "zh": "一般车辆", "en": "Vehicles in General" },
+      "B62": { "zh": "无轨陆用车辆", "en": "Land Vehicles for Travelling Otherwise Than on Rails" },
+      "B64": { "zh": "飞行器；航空；宇宙航行", "en": "Aircraft; Aviation; Cosmonautics" },
+      "B65": { "zh": "输送；包装；贮存", "en": "Conveying; Packing; Storing" }
+    }
+  },
+  "C": {
+    "title_zh": "化学；冶金",
+    "title_en": "Chemistry; Metallurgy",
+    "classes": {
+      "C01": { "zh": "无机化学", "en": "Inorganic Chemistry" },
+      "C02": { "zh": "水的处理", "en": "Treatment of Water" },
+      "C04": { "zh": "水泥；混凝土；人造石", "en": "Cements; Concrete; Artificial Stone" },
+      "C07": { "zh": "有机化学", "en": "Organic Chemistry" },
+      "C08": { "zh": "有机高分子化合物", "en": "Organic Macromolecular Compounds" },
+      "C09": { "zh": "染料；涂料；抛光剂；天然树脂", "en": "Dyes; Paints; Polishes; Natural Resins" },
+      "C10": { "zh": "石油、天然气或焦炭工业", "en": "Petroleum, Gas or Coke Industries" },
+      "C12": { "zh": "生物化学；啤酒；烈性酒；果汁酒；醋", "en": "Biochemistry; Beer; Spirits; Wine; Vinegar" },
+      "C22": { "zh": "冶金；黑色或有色合金", "en": "Metallurgy; Ferrous or Non-Ferrous Alloys" },
+      "C23": { "zh": "对金属材料的镀覆；化学表面处理", "en": "Coating Metallic Material" },
+      "C25": { "zh": "电解或电泳方法；其装置", "en": "Electrolytic or Electrophoretic Processes" }
+    }
+  },
+  "D": {
+    "title_zh": "纺织；造纸",
+    "title_en": "Textiles; Paper",
+    "classes": {
+      "D01": { "zh": "天然或人造的线或纤维；纺纱", "en": "Natural or Man-Made Threads or Fibres; Spinning" },
+      "D02": { "zh": "纱线；纱线或绳索的机械整理；整经或络经", "en": "Yarns; Mechanical Finishing of Yarns or Ropes" },
+      "D03": { "zh": "织造", "en": "Weaving" },
+      "D04": { "zh": "编带；花边制作；针织", "en": "Braiding; Lace-Making; Knitting" },
+      "D06": { "zh": "织物等的处理；洗涤", "en": "Treatment of Textiles; Laundering" },
+      "D21": { "zh": "造纸；纤维素的生产", "en": "Paper-Making; Production of Cellulose" }
+    }
+  },
+  "E": {
+    "title_zh": "固定建筑物",
+    "title_en": "Fixed Constructions",
+    "classes": {
+      "E01": { "zh": "道路、铁路或桥梁的建筑", "en": "Construction of Roads, Railways, or Bridges" },
+      "E02": { "zh": "水利工程；基础；疏浚", "en": "Hydraulic Engineering; Foundations; Soil-Shifting" },
+      "E03": { "zh": "给水；排水", "en": "Water Supply; Sewerage" },
+      "E04": { "zh": "建筑物", "en": "Building" },
+      "E05": { "zh": "锁；钥匙；窗或门的附件", "en": "Locks; Keys; Window or Door Fittings" },
+      "E06": { "zh": "门、窗、百叶窗或卷辊式帘", "en": "Doors, Windows, Shutters, or Roller Blinds" },
+      "E21": { "zh": "钻进；采矿", "en": "Earth or Rock Drilling; Mining" }
+    }
+  },
+  "F": {
+    "title_zh": "机械工程；照明；加热；武器；爆破",
+    "title_en": "Mechanical Engineering; Lighting; Heating; Weapons; Blasting",
+    "classes": {
+      "F01": { "zh": "一般的机器或发动机", "en": "Machines or Engines in General" },
+      "F02": { "zh": "内燃机；热气或燃气发动机", "en": "Combustion Engines" },
+      "F03": { "zh": "液力机械或发动机；风力、弹力、重力或其他发动机", "en": "Machines or Engines for Liquids; Wind, Spring, or Weight Motors" },
+      "F04": { "zh": "液体变容式机械；液体泵或弹性流体泵", "en": "Positive-Displacement Machines for Liquids; Pumps" },
+      "F15": { "zh": "流体压力执行机构；一般液压技术和气动技术", "en": "Fluid-Pressure Actuators; Hydraulics or Pneumatics in General" },
+      "F16": { "zh": "工程元件或部件", "en": "Engineering Elements or Units" },
+      "F21": { "zh": "照明", "en": "Lighting" },
+      "F24": { "zh": "供热；炉灶；通风", "en": "Heating; Ranges; Ventilating" },
+      "F25": { "zh": "制冷或冷却；加热和制冷的联合系统", "en": "Refrigeration or Cooling" },
+      "F28": { "zh": "热交换", "en": "Heat Exchange in General" }
+    }
+  },
+  "G": {
+    "title_zh": "物理",
+    "title_en": "Physics",
+    "classes": {
+      "G01": { "zh": "测量；测试", "en": "Measuring; Testing" },
+      "G02": { "zh": "光学", "en": "Optics" },
+      "G03": { "zh": "摄影术；电影术", "en": "Photography; Cinematography" },
+      "G05": { "zh": "控制；调节", "en": "Controlling; Regulating" },
+      "G06": { "zh": "计算；推算；计数", "en": "Computing; Calculating; Counting" },
+      "G07": { "zh": "核算装置", "en": "Checking-Devices" },
+      "G08": { "zh": "信号装置", "en": "Signalling" },
+      "G09": { "zh": "教育；密码术；显示", "en": "Educating; Cryptography; Display" },
+      "G10": { "zh": "乐器；声学", "en": "Musical Instruments; Acoustics" },
+      "G11": { "zh": "信息存储", "en": "Information Storage" },
+      "G16": { "zh": "信息和通信技术", "en": "Information and Communication Technology" }
+    }
+  },
+  "H": {
+    "title_zh": "电学",
+    "title_en": "Electricity",
+    "classes": {
+      "H01": { "zh": "基本电气元件", "en": "Basic Electric Elements" },
+      "H02": { "zh": "发电、变电或配电", "en": "Generation, Conversion, or Distribution of Electric Power" },
+      "H03": { "zh": "基本电子电路", "en": "Basic Electronic Circuitry" },
+      "H04": { "zh": "电通信技术", "en": "Electric Communication Technique" },
+      "H05": { "zh": "其他类目不包含的电技术", "en": "Electric Techniques Not Otherwise Provided For" },
+      "H10": { "zh": "半导体器件；其他类目不包含的电固体器件", "en": "Semiconductor Devices" }
+    }
+  }
+}
